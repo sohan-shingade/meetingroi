@@ -1,0 +1,87 @@
+/* =============================================
+   MeetingROI Chrome Extension Styles
+   ============================================= */
+
+/* --- Floating cost ticker (video call pages) --- */
+
+.mroi-ticker {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #0a0a1a;
+  border: 1px solid #1a1a35;
+  padding: 12px 20px;
+  z-index: 99999;
+  border-radius: 0;
+  font-family: "SF Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+  min-width: 160px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.mroi-ticker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.mroi-ticker-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #6a6a8a;
+  line-height: 1;
+}
+
+.mroi-ticker-close {
+  background: none;
+  border: none;
+  color: #6a6a8a;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  font-family: inherit;
+  transition: color 0.15s ease;
+}
+
+.mroi-ticker-close:hover {
+  color: #ffffff;
+}
+
+.mroi-ticker-amount {
+  font-size: 32px;
+  font-weight: 700;
+  color: #34d399;
+  line-height: 1.2;
+  font-family: "SF Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+}
+
+.mroi-ticker-elapsed {
+  font-size: 12px;
+  color: #6a6a8a;
+  line-height: 1;
+  margin-top: 2px;
+  font-family: "SF Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+}
+
+/* --- Google Calendar cost badge overlay --- */
+
+.mroi-calendar-cost {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #34d399;
+  font-family: "SF Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+  margin-left: 6px;
+  vertical-align: middle;
+  white-space: nowrap;
+  line-height: 1;
+}

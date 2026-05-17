@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeetingROI Settings</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 300px;
+      background: #050510;
+      color: #ffffff;
+      font-family: "SF Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+      font-size: 13px;
+      padding: 20px;
+    }
+
+    .header {
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #34d399;
+      letter-spacing: 0.5px;
+    }
+
+    .header p {
+      font-size: 11px;
+      color: #6a6a8a;
+      margin-top: 4px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: #6a6a8a;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 8px 12px;
+      background: #0a0a1a;
+      border: 1px solid #1a1a35;
+      border-radius: 0;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .field input:focus {
+      border-color: #34d399;
+    }
+
+    .field input::placeholder {
+      color: #3a3a5a;
+    }
+
+    .btn-save {
+      width: 100%;
+      padding: 10px;
+      background: #34d399;
+      color: #050510;
+      border: none;
+      border-radius: 0;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+      margin-top: 4px;
+    }
+
+    .btn-save:hover {
+      background: #2cb883;
+    }
+
+    .status {
+      text-align: center;
+      font-size: 11px;
+      color: #34d399;
+      margin-top: 10px;
+      min-height: 16px;
+      transition: opacity 0.3s ease;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #1a1a35;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>MeetingROI Settings</h1>
+    <p>Configure your meeting cost tracker</p>
+  </div>
+
+  <div class="field">
+    <label>Hourly Rate ($)</label>
+    <input type="number" id="hourlyRate" placeholder="75" min="1" step="1">
+  </div>
+
+  <div class="field">
+    <label>Default Attendees</label>
+    <input type="number" id="attendeeCount" placeholder="3" min="1" step="1">
+  </div>
+
+  <hr class="divider">
+
+  <div class="field">
+    <label>API URL (optional)</label>
+    <input type="url" id="apiUrl" placeholder="https://your-app.vercel.app">
+  </div>
+
+  <button class="btn-save" id="saveBtn">Save Settings</button>
+  <div class="status" id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
